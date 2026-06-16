@@ -1,0 +1,51 @@
+transaction_id,date,department,category,description,vendor_customer,amount,type,budget_amount,actual_amount,payment_status
+SCH001,2025-01-05,Phòng Kế toán,Học phí,Thu học phí học kỳ 1 khối 10,Học sinh khối 10,450000000,Income,450000000,450000000,Paid
+SCH002,2025-01-08,Phòng Cơ sở vật chất,Bảo trì,Sửa chữa bàn ghế phòng học,Công ty Nội thất Hòa Phát,28000000,Expense,30000000,28000000,Paid
+SCH003,2025-01-10,Phòng IT,Internet,Thanh toán internet tháng 1,VNPT Hà Nội,8500000,Expense,9000000,8500000,Paid
+SCH004,2025-01-12,Phòng Hành chính,Văn phòng phẩm,Mua giấy in bút viết hồ sơ,Nhà sách Fahasa,12500000,Expense,12000000,12500000,Paid
+SCH005,2025-01-15,Phòng Tuyển sinh,Lệ phí tuyển sinh,Thu lệ phí xét tuyển đầu vào,Phụ huynh học sinh,68000000,Income,65000000,68000000,Paid
+SCH006,2025-01-18,Thư viện,Sách giáo khoa,Mua sách tham khảo học kỳ mới,Nhà xuất bản Giáo dục Việt Nam,42000000,Expense,45000000,42000000,Paid
+SCH007,2025-01-20,Phòng Đào tạo,Thi cử,Chi phí in đề thi học kỳ,Công ty In Minh Châu,18500000,Expense,20000000,18500000,Paid
+SCH008,2025-01-25,Phòng Kế toán,Học phí,Thu học phí bổ sung,Học sinh chuyển khoản,72000000,Income,80000000,72000000,Partial
+SCH009,2025-02-02,Phòng Cơ sở vật chất,Điện nước,Thanh toán tiền điện tháng 1,EVN Hà Nội,56000000,Expense,52000000,56000000,Paid
+SCH010,2025-02-04,Phòng Y tế học đường,Vật tư y tế,Mua khẩu trang nước sát khuẩn,Công ty Dược phẩm Việt Đức,9400000,Expense,10000000,9400000,Paid
+SCH011,2025-02-07,Phòng IT,Thiết bị,Mua máy chiếu cho phòng học,Công ty Tin học An Phát,75000000,Expense,70000000,75000000,Paid
+SCH012,2025-02-10,Phòng Kế toán,Tài trợ,Nhận tài trợ học bổng,Ngân hàng Vietcombank,120000000,Income,100000000,120000000,Paid
+SCH013,2025-02-12,Đoàn Thanh niên,Sự kiện,Tổ chức hội trại xuân,Công ty Sự kiện Sao Việt,36000000,Expense,35000000,36000000,Paid
+SCH014,2025-02-15,Phòng Hành chính,Bảo hiểm,Thanh toán bảo hiểm học sinh,Bảo Việt Hà Nội,88000000,Expense,90000000,88000000,Pending
+SCH015,2025-02-18,Phòng Cơ sở vật chất,Vệ sinh,Thuê dịch vụ vệ sinh trường học,Công ty Môi trường Xanh,22000000,Expense,25000000,22000000,Paid
+SCH016,2025-02-22,Phòng Kế toán,Bán trú,Thu phí ăn bán trú tháng 2,Phụ huynh học sinh,310000000,Income,300000000,310000000,Paid
+SCH017,2025-03-01,Nhà ăn,Thực phẩm,Mua thực phẩm tuần 1 tháng 3,Siêu thị WinMart,67000000,Expense,65000000,67000000,Paid
+SCH018,2025-03-03,Phòng Đào tạo,Tập huấn,Chi phí tập huấn giáo viên,Trung tâm Bồi dưỡng Giáo dục,24000000,Expense,30000000,24000000,Paid
+SCH019,2025-03-05,Phòng Kế toán,Học phí,Thu học phí học kỳ 2 khối 11,Học sinh khối 11,520000000,Income,520000000,520000000,Paid
+SCH020,2025-03-08,Phòng IT,Phần mềm,Gia hạn phần mềm quản lý học sinh,Công ty MISA,38000000,Expense,40000000,38000000,Paid
+SCH021,2025-03-10,Phòng Cơ sở vật chất,Sửa chữa,Sơn lại dãy phòng học A,Công ty Xây dựng Hà Thành,145000000,Expense,130000000,145000000,Partial
+SCH022,2025-03-12,Thư viện,Thiết bị,Mua máy quét mã sách,Công ty Thiết bị Giáo dục Hồng Hà,16500000,Expense,18000000,16500000,Paid
+SCH023,2025-03-15,Phòng Tuyển sinh,Marketing,Chi phí quảng bá tuyển sinh,Meta Ads Việt Nam,27000000,Expense,30000000,27000000,Paid
+SCH024,2025-03-17,Phòng Kế toán,Đồng phục,Thu tiền đồng phục học sinh,Phụ huynh học sinh,96000000,Income,95000000,96000000,Paid
+SCH025,2025-03-20,Phòng Hành chính,Lương,Chi trả lương nhân viên tháng 3,Cán bộ nhân viên,780000000,Expense,780000000,780000000,Paid
+SCH026,2025-03-25,Phòng Y tế học đường,Khám sức khỏe,Chi phí khám sức khỏe định kỳ,Bệnh viện Đa khoa Hà Nội,62000000,Expense,65000000,62000000,Pending
+SCH027,2025-04-01,Phòng Kế toán,Phí ngoại khóa,Thu phí tham quan bảo tàng,Phụ huynh học sinh,84000000,Income,90000000,84000000,Partial
+SCH028,2025-04-03,Đoàn Thanh niên,Sự kiện,Tổ chức ngày hội sách,Nhà sách Tiền Phong,21000000,Expense,20000000,21000000,Paid
+SCH029,2025-04-05,Phòng Cơ sở vật chất,Điện nước,Thanh toán tiền nước tháng 3,HAWACOM,17500000,Expense,18000000,17500000,Paid
+SCH030,2025-04-08,Phòng IT,Bảo trì,Bảo trì hệ thống camera an ninh,Công ty Camera Việt,29500000,Expense,28000000,29500000,Paid
+SCH031,2025-04-10,Phòng Kế toán,Cho thuê cơ sở,Thu tiền cho thuê sân thể thao,Câu lạc bộ Bóng đá Hà Nội,45000000,Income,40000000,45000000,Paid
+SCH032,2025-04-12,Phòng Đào tạo,Giáo trình,In tài liệu học tập cho học sinh,Công ty In Trường Sơn,33500000,Expense,35000000,33500000,Paid
+SCH033,2025-04-15,Phòng Cơ sở vật chất,Thiết bị,Mua quạt trần lớp học,Điện máy Nguyễn Kim,58000000,Expense,60000000,58000000,Paid
+SCH034,2025-04-18,Nhà ăn,Doanh thu căn tin,Thu doanh thu căn tin tháng 4,Học sinh và giáo viên,185000000,Income,170000000,185000000,Paid
+SCH035,2025-04-20,Phòng Hành chính,Phí pháp lý,Lệ phí đăng ký kiểm định chất lượng,Sở Giáo dục và Đào tạo,15000000,Expense,15000000,15000000,Paid
+SCH036,2025-04-25,Phòng Kế toán,Học phí,Thu học phí còn nợ tháng 4,Học sinh chưa hoàn tất học phí,135000000,Income,160000000,135000000,Overdue
+SCH037,2025-05-02,Phòng Cơ sở vật chất,Cây xanh,Chăm sóc cây xanh sân trường,Công ty Cây xanh Thăng Long,12500000,Expense,14000000,12500000,Paid
+SCH038,2025-05-04,Phòng IT,Thiết bị,Mua laptop cho phòng giáo viên,FPT Shop,92000000,Expense,90000000,92000000,Paid
+SCH039,2025-05-06,Phòng Đào tạo,Khen thưởng,Chi thưởng học sinh giỏi cấp thành phố,Học sinh đạt giải,48000000,Expense,50000000,48000000,Paid
+SCH040,2025-05-08,Phòng Kế toán,Tài trợ,Nhận tài trợ thiết bị học tập,Công ty FPT Education,150000000,Income,120000000,150000000,Paid
+SCH041,2025-05-10,Phòng Hành chính,Văn phòng phẩm,Mua mực in hồ sơ tuyển sinh,Công ty Văn phòng phẩm Thiên Long,18500000,Expense,20000000,18500000,Paid
+SCH042,2025-05-12,Thư viện,Bản quyền,Tải khoản thư viện số học sinh,Công ty Tri Thức Số,26000000,Expense,30000000,26000000,Pending
+SCH043,2025-05-15,Phòng Kế toán,Bán trú,Thu phí ăn bán trú tháng 5,Phụ huynh học sinh,325000000,Income,320000000,325000000,Paid
+SCH044,2025-05-18,Phòng Cơ sở vật chất,An ninh,Thuê bảo vệ trường học,Công ty Bảo vệ Long Hải,54000000,Expense,55000000,54000000,Paid
+SCH045,2025-05-20,Phòng Tuyển sinh,Lệ phí hồ sơ,Thu lệ phí hồ sơ nhập học,Học sinh đăng ký mới,73000000,Income,70000000,73000000,Paid
+SCH046,2025-05-22,Phòng Y tế học đường,Vật tư y tế,Mua tủ thuốc lớp học,Công ty Thiết bị Y tế Hà Nội,14500000,Expense,15000000,14500000,Paid
+SCH047,2025-05-25,Đoàn Thanh niên,Hoạt động ngoại khóa,Chi phí cuộc thi văn nghệ,Công ty Âm thanh Ánh sáng Việt,39000000,Expense,35000000,39000000,Partial
+SCH048,2025-06-01,Phòng Kế toán,Học phí,Thu học phí học kỳ hè,Học sinh đăng ký học hè,280000000,Income,260000000,280000000,Paid
+SCH049,2025-06-03,Phòng Cơ sở vật chất,Sửa chữa,Sửa hệ thống điều hòa phòng máy,Công ty Điện lạnh Bách Khoa,64000000,Expense,60000000,64000000,Paid
+SCH050,2025-06-05,Phòng Hành chính,Lương,Chi trả phụ cấp giáo viên coi thi,Giáo viên nhà trường,115000000,Expense,110000000,115000000,Pending
